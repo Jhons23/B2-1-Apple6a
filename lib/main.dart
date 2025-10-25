@@ -5,6 +5,8 @@ import 'package:http/http.dart' as http;
 void main() {
   runApp(MyApp()); // Cambiado el nombres de la app a MyApp
 }
+// Iniciales del equipo apple6a_j_q_c_g_r_m
+// Johan Quinde Bustos
 
 class MyApp extends StatelessWidget {
   @override
